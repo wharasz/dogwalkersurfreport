@@ -1,5 +1,20 @@
 [
   {
+  "date": "2026-12-07",
+  "day": "Monday",
+  "time": "8:24 AM",
+  "folder": "2026-12-07",
+  "headline": "Clean but Flat, Athena Says Do Your Chores",
+  "text": "Mid tide and outgoing at 8:24. Surf is 0-1 feet, and southwest winds around 5 mph are keeping it clean. It's a hot day out, but there's not much for surf. Athena says do your chores.",
+  "photos": 4,
+  "photoAlts": [
+    "Small clean lines rolling into the shore under a clear blue sky, seen past sea oats and dune vegetation",
+    "Calm blue ocean with knee-high lines breaking lightly near the beach behind green dune shrubs",
+    "Faint lines on a mostly flat ocean beyond the sea oats, with a single wisp of cloud in a clear sky",
+    "Athena walking down the sandy dune path through sea grape toward the beach, with the morning sun glowing over the ocean"
+  ]
+},
+  {
   "date": "2026-12-06",
   "day": "Sunday",
   "time": "8:15 AM",
