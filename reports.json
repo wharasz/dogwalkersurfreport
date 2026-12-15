@@ -1,5 +1,21 @@
 [
   {
+  "date": "2026-12-15",
+  "day": "Tuesday",
+  "time": "10:00 AM",
+  "folder": "2026-12-15",
+  "headline": "Jumbled, Rainy, and Kinda Gross",
+  "text": "10 am hightide incoming 2-3' with 25 mph SSW winds. Jumbled, rainy, and kinda gross out. Keep an eye on the wind, but don't get your hopes up.",
+  "photos": 5,
+  "photoAlts": [
+    "Brown, wind-churned surf breaking in uneven sections under a flat gray sky, with sea oats, sea grapes, and bright green bay cedar on the dune in the foreground",
+    "A lone shorebreak wave curling over in murky water as the incoming high tide pushes whitewater up the beach, sea oats bent in the stiff SSW wind",
+    "A shrimp boat on the hazy horizon beyond a choppy, whitecapped ocean, with messy 2-3 foot waves breaking over dense green dune scrub",
+    "A sandy beach path cutting through the dunes toward a rainy, jumbled sea, with sea oats leaning hard in the wind",
+    "Two birds gliding over a gray, wind-chopped ocean as foamy whitewater floods the inside, with sea oats, sea grapes, and yellow dune sunflowers on the dune"
+  ]
+},
+  {
   "date": "2026-12-14",
   "day": "Monday",
   "time": "7:30 AM",
