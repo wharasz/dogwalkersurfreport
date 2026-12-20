@@ -1,5 +1,20 @@
 [
   {
+  "date": "2026-12-20",
+  "day": "Sunday",
+  "time": "8:30 AM",
+  "folder": "2026-12-20",
+  "headline": "Pretty Fun",
+  "text": "Low tide at 8:30 AM and outgoing. 3-4'+ with NW winds at 10-15. Looks pretty fun. Go surf.",
+  "photos": 4,
+  "photoAlts": [
+    "Several clean lines stacked up to the horizon, with offshore spray blowing back off a peak breaking on the outer bar, sea oats and a sandy beach path in the foreground",
+    "Even, rolling lines on the outer bars and whitewater on the inside, with sunlit sea oats and dune grass in front",
+    "Green wall peeling along the inside bar with offshore spray off the lip, sea oats and dune plants in the foreground",
+    "Athena on the wooden beach crossover stairs glancing back at the camera, with the sandy dune path, surf and broken clouds lit by the morning sun behind her"
+  ]
+},
+  {
   "date": "2026-12-19",
   "day": "Saturday",
   "time": "8:40 AM",
