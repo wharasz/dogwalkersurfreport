@@ -1,5 +1,21 @@
 [
   {
+  "date": "2026-12-23",
+  "day": "Wednesday",
+  "time": "9:12 AM",
+  "folder": "2026-12-23",
+  "headline": "Plenty of Swell, Too Much Wind",
+  "text": "High tide outgoing. 4-5' and breaking outside, but SSE winds at 15-17 mph are just tearing it apart. Plenty of swell out there. Lots of erosion from this south swell.",
+  "photos": 5,
+  "photoAlts": [
+    "A green wave breaking in the middle of a choppy, foam-streaked ocean, with a sandy path running between sea oats and dune grass in front",
+    "Wind-blown peaks stacking up on the outer bar with spray coming off the tops, two lines of whitewater inside and sea oats on the dune",
+    "A green peak standing up on the outer bar beside a long stretch of whitewater, with more waves breaking inside and a shorebird at the water's edge",
+    "Line after line of whitewater from the outer bar to the beach, with one green wall still standing in the middle and sea oats blowing in front",
+    "Athena on the wooden beach crossover stairs looking off to the right, with the sandy dune path, sea grape and rough surf ahead under a bright morning sun"
+  ]
+},
+  {
   "date": "2026-12-22",
   "day": "Tuesday",
   "time": "8:30 AM",
