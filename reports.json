@@ -1,5 +1,23 @@
 [
   {
+  "date": "2026-12-27",
+  "day": "Sunday",
+  "time": "7:30 AM",
+  "folder": "2026-12-27",
+  "headline": "Surf Alert: Very Clean and Super Fun",
+  "text": "7:30 incoming high tide. 3-4' and very clean with NW winds at 10 mph. Looks super fun. Surf alert!",
+  "photos": 7,
+  "photoAlts": [
+    "Lines of whitewater rolling in from the outer bar to the beach, seen through sea oats with a round green dune shrub in front under soft pink and gray clouds",
+    "A wave throwing up spray as it breaks on the inside bar, with a bright orange sunrise glowing under a dark bank of clouds",
+    "A smooth green line rolling toward the outer bar with a wave breaking inside, framed by sea oats under a pale pink and lavender sky",
+    "A clean green wall standing up on the outer bar with offshore spray blowing off the top, sea oats and dune shrubs in front under a pastel sunrise",
+    "A clean wave peeling right with a steep green section ahead of the whitewater, and golden light breaking through the clouds on the right",
+    "Waves breaking on both sides of the outer bar with a small green peak between them, under a gold and orange sunrise with sea oats in front",
+    "Athena on the wooden beach crossover stairs looking off to the left, with red and green sea grape, the sandy dune path and lines of whitewater beyond"
+  ]
+},
+  {
   "date": "2026-12-26",
   "day": "Saturday",
   "time": "8:30 AM",
