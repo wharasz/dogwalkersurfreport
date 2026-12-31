@@ -1,5 +1,21 @@
 [
     {
+  "date": "2026-12-31",
+  "day": "Thursday",
+  "time": "9:30 AM",
+  "folder": "2026-12-31",
+  "headline": "Lots of Swell, Lots of Wind",
+  "text": "3-4'+ with NW winds at 15+ mph. Lots of swell, but the wind is dragging it apart a bit at low tide. Maybe find shelter behind a structure.",
+  "photos": 5,
+  "photoAlts": [
+    "Three lines of waves stacked up from the outer bar to the beach, with wind blowing spray off the tops and sea oats in the foreground under a pale blue sky",
+    "A big plume of spray blowing off the back of a breaking green wave, with a thick stand of sea oats and dune grass in front",
+    "A long green wall standing up beside a section of whitewater, with sea oats and a bright green dune shrub in front and puffy white clouds on the horizon",
+    "Broken lines of whitewater and short green sections across the sandbars, with round green shrubs and sea grape covering the dune under a clear blue sky",
+    "Athena the brindle dog on the wooden beach crossover stairs, looking out over the sea grape and sandy dune path to lines of whitewater under a blue sky"
+  ]
+},
+    {
   "date": "2026-12-30",
   "day": "Wednesday",
   "time": "7:50 AM",
