@@ -1,5 +1,22 @@
 [
     {
+  "date": "2027-01-01",
+  "day": "Friday",
+  "time": "9:05 AM",
+  "folder": "2027-01-01",
+  "headline": "Seek Shelter",
+  "text": "Low tide at 9:05 AM and incoming. 2-4' with NNW winds at 12 mph putting some grain on it. Seek shelter behind a structure.",
+  "photos": 6,
+  "photoAlts": [
+    "Three lines of whitewater rolling in under a blue sky, with a beach walker in a blue shirt and cap passing behind the sea oats and dune grass",
+    "Green wall breaking in sections on the outer bar with spray coming off the lip, a bright green dune shrub and sea grape in the foreground",
+    "Outer bar peak feathering with spray blowing back off the top, backlit sea oats lining the dune in front",
+    "Wide view of green walls stacked up across the outer and inside bars, wind texture on the water and dune plants in the foreground",
+    "Closer look at two lines of whitewater breaking across the bars, with wind grain on the water outside and sea oats in front",
+    "Athena in profile on the wooden beach crossover stairs, with the sandy dune path, surf and bright morning sun behind her"
+  ]
+},
+    {
   "date": "2026-12-31",
   "day": "Thursday",
   "time": "9:30 AM",
