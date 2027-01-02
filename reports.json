@@ -1,5 +1,21 @@
 [
     {
+  "date": "2027-01-02",
+  "day": "Saturday",
+  "time": "8:15 AM",
+  "folder": "2027-01-02",
+  "headline": "Surf Alert!",
+  "text": "Low tide at 8:15 AM and outgoing. It's a beautiful 3-4' with NW winds at 10 mph. Surf alert! Athena says go shred with your friends.",
+  "photos": 5,
+  "photoAlts": [
+    "Green walls peeling on the outer bar with offshore spray blowing off the lip, two more lines of whitewater inside, sea oats and golden dune grass in front",
+    "Backlit wave standing up on the outer bar in the silver glare of the morning sun, sea oats and dune plants in silhouette",
+    "Long green wall breaking in sections on the outer bar with offshore spray, shorebreak throwing up whitewater inside, bright green dune shrubs in the foreground",
+    "Clean green wall peeling along the outer bar with an open face ahead of the whitewater, a beach walker in a red hooded jacket at the left edge",
+    "Athena heading down the sandy dune path toward the beach, with sea grape in the foreground, lines of surf and the morning sun over the ocean"
+  ]
+},
+    {
   "date": "2027-01-01",
   "day": "Friday",
   "time": "9:05 AM",
